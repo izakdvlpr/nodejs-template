@@ -38,7 +38,7 @@
   },
   "homepage": "https://github.com/zevdvlpr/nodejs-template#readme",
   "dependencies": {
-    "express": "^4.17.1"
+    "express": "^4.22.0"
   },
   "devDependencies": {
     "@babel/cli": "^7.10.3",
